@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiTestingApp.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label
+                Text="File Picker Test"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1"/>
+
+            <Button
+                x:Name="FilePickerBtn"
+                Text="pick file"
+                SemanticProperties.Hint="open file picker"
+                Clicked="OnOpenFileClicked"
+                HorizontalOptions="Fill"/>
+
+            <Label
+                x:Name="FileInfoLabel"
+                Text="Updated when you've selected the file with filename"/>
+
+            <Label
+                x:Name="FileResultString"
+                Text="Updated when you've selected the file with serealized result"/>
+
+            <Button
+                x:Name="GeoLocationBtn"
+                Text="Get Last Location"
+                SemanticProperties.Hint="get last location"
+                Clicked="OnGeoLocationClicked"
+                HorizontalOptions="Fill"/>
+
+            <Label
+                x:Name="GeoLocationLabel"
+                Text="Updated when you've got a location"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
